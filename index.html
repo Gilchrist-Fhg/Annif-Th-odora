@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ff4f9a">
+    <meta name="description" content="Une surprise rose et pleine de joie pour l’anniversaire de Theodora.">
+    <title>Theodora, c’est ton jour !</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="intro-screen" id="intro-screen">
+      <div class="intro-glitter glitter-a" aria-hidden="true">✦</div>
+      <div class="intro-glitter glitter-b" aria-hidden="true">✳</div>
+      <div class="intro-glitter glitter-c" aria-hidden="true">♥</div>
+      <div class="gift-wrap" aria-hidden="true">
+        <div class="gift-bow"><span></span><span></span></div>
+        <div class="gift-lid"></div>
+        <div class="gift-box"><span class="gift-ribbon"></span></div>
+        <div class="gift-shadow"></div>
+      </div>
+      <p class="intro-overline">UNE PETITE SURPRISE POUR</p>
+      <h1 class="intro-name">Theodora<span>!</span></h1>
+      <p class="intro-copy">Ta journée spéciale commence maintenant.</p>
+      <button class="open-gift-button" id="open-gift" type="button">Ouvrir ma surprise <span>↗</span></button>
+      <span class="intro-date">21 · 12 · 2026</span>
+    </div>
+
+    <div class="site-shell" id="site-shell" aria-hidden="true">
+      <div class="background-blob blob-one" aria-hidden="true"></div>
+      <div class="background-blob blob-two" aria-hidden="true"></div>
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Retour en haut">T<span>♥</span></a>
+        <span class="topbar-center">21 DÉCEMBRE <i>✳</i> THEODORA DAY</span>
+        <a class="topbar-jump" href="#photos">L’ALBUM <span>↓</span></a>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-sticker sticker-birthday" aria-hidden="true"><i class="fa-solid fa-cake-candles"></i><b>DAY!</b></div>
+          <div class="hero-sticker sticker-heart" aria-hidden="true"><i class="fa-solid fa-heart"></i></div>
+          <div class="hero-sticker sticker-sparkle" aria-hidden="true"><i class="fa-solid fa-star"></i></div>
+          <div class="hero-content">
+            <p class="hero-kicker"><span></span> AUJOURD’HUI, ON CÉLÈBRE TOI <span></span></p>
+            <h1 class="hero-title"><span class="title-small">C’EST</span><br>TON <em>JOUR</em><span class="title-dot">!</span></h1>
+            <p class="hero-name">Theodora <span>GBETCHOEVI</span></p>
+            <p class="hero-message">Une journée remplie de <strong>rose, de rires</strong><br>et de tout l’amour que tu mérites.</p>
+            <a class="hero-cta" href="#photos">Voir ma surprise <span>↓</span></a>
+          </div>
+          <div class="hero-visual" aria-label="Gâteau rose d’anniversaire décoré de cœurs">
+            <div class="visual-halo"></div>
+            <div class="hero-ribbon">C’EST TA JOURNÉE ✦ C’EST TA JOURNÉE ✦</div>
+            <div class="cake-illustration">
+              <span class="cake-sparkle cake-sparkle-one">✦</span>
+              <span class="cake-sparkle cake-sparkle-two">♥</span>
+              <span class="cake-sparkle cake-sparkle-three">✧</span>
+              <div class="cake-flame"></div>
+              <div class="cake-candle"></div>
+              <div class="cake-top"><span>♥</span><span>✦</span><span>♥</span></div>
+              <div class="cake-tier cake-tier-top"><i></i><i></i><i></i></div>
+              <div class="cake-tier cake-tier-bottom"><b>♥</b><b>✧</b><b>♥</b></div>
+              <div class="cake-plate"></div>
+            </div>
+            <div class="age-burst"><span>CHAPITRE</span><b>20</b><span>✨ ANS ✨</span></div>
+            <span class="visual-caption">N’oublie pas de faire un vœu !</span>
+          </div>
+          <div class="hero-bottom-note"><span>♡</span> FAIS DÉFILER POUR LA SUITE <span>♡</span></div>
+        </section>
+
+        <div class="ticker" aria-label="Joyeux anniversaire Theodora">
+          <div class="ticker-track" aria-hidden="true">
+            <span>JOYEUX ANNIVERSAIRE</span><i>♥</i><span>THEODORA</span><i>✦</i><span>QUE DU BONHEUR</span><i>♥</i>
+            <span>JOYEUX ANNIVERSAIRE</span><i>♥</i><span>THEODORA</span><i>✦</i><span>QUE DU BONHEUR</span><i>♥</i>
+          </div>
+        </div>
+
+        <section class="celebration-wrap" aria-label="Message d’anniversaire">
+          <div class="celebration-card">
+            <div class="celebration-date" aria-hidden="true"><strong>21</strong><span>DÉC.</span></div>
+            <div class="celebration-copy">
+              <span>ALERTE ANNIVERSAIRE <i>♥</i></span>
+              <strong>Aujourd’hui, la star, c’est toi !</strong>
+              <p>Profite de chaque seconde : cette journée est entièrement à toi.</p>
+            </div>
+            <div class="celebration-sparkle" aria-hidden="true">✦</div>
+          </div>
+        </section>
+
+        <section class="candle-section" id="candle-section" aria-labelledby="candle-title">
+          <p class="candle-kicker">IL NE MANQUE PLUS QUE TON SOUFFLE</p>
+          <h2 id="candle-title">Souffle les bougies, <em>Theodora !</em></h2>
+          <p class="candle-instructions" id="candle-instructions">Souffle devant ton micro ou appuie sur le bouton pour chaque bougie.</p>
+          <div class="birthday-cake" aria-label="Gâteau avec trois bougies">
+            <div class="birthday-candle"><span class="birthday-flame"></span><span class="birthday-wick"></span></div>
+            <div class="birthday-candle"><span class="birthday-flame"></span><span class="birthday-wick"></span></div>
+            <div class="birthday-candle"><span class="birthday-flame"></span><span class="birthday-wick"></span></div>
+            <div class="birthday-cake-top"></div>
+            <div class="birthday-cake-base"><span>HAPPY BIRTHDAY</span></div>
+          </div>
+          <p class="blow-status" id="blow-status" aria-live="polite">3 bougies encore allumées</p>
+          <div class="candle-actions">
+            <button class="blow-button" id="blow-button" type="button">Souffler une bougie <span>↗</span></button>
+            <button class="microphone-button" id="microphone-button" type="button">Activer le micro <span>♫</span></button>
+          </div>
+          <div class="birthday-reveal" id="birthday-reveal" role="dialog" aria-modal="true" aria-label="Joyeux anniversaire" hidden>
+            <div class="birthday-reveal-card">
+              <span class="birthday-reveal-small">BON ANNIVERSAIRE</span>
+              <strong>Theodora !</strong>
+              <p>Que cette nouvelle année soit aussi belle que toi ✨</p>
+              <button id="close-birthday-reveal" type="button">Fermer</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="scratch-section" aria-labelledby="scratch-title">
+          <div class="scratch-heading">
+            <span>UN PETIT SECRET RIEN QUE POUR TOI</span>
+            <h2 id="scratch-title">Gratte… et découvre <em>ton message !</em></h2>
+          </div>
+          <div class="scratch-card-wrap">
+            <span class="scratch-doodle doodle-left" aria-hidden="true">✳</span>
+            <div class="scratch-card">
+              <div class="scratch-message" id="scratch-message" aria-hidden="true">
+                <span>UN VŒU POUR TOI</span>
+                <strong>Theodora, que ta vie<br>soit remplie de magie !</strong>
+                <span class="scratch-message-heart">♥ ✨ ♥</span>
+              </div>
+              <canvas class="scratch-canvas" id="scratch-canvas" role="button" tabindex="0" aria-label="Carte à gratter. Frotte avec le doigt ou la souris pour révéler ton message secret." aria-describedby="scratch-instructions"></canvas>
+            </div>
+            <span class="scratch-doodle doodle-right" aria-hidden="true">♡</span>
+          </div>
+          <p class="scratch-instructions" id="scratch-instructions">Frotte la carte avec ton doigt ou ta souris pour révéler ton message ✨</p>
+        </section>
+
+        <section class="photo-section" id="photos">
+          <div class="section-topline"><span>LE PETIT ALBUM DE THEODORA</span><span>ÉDITION SPÉCIALE <b>♥</b></span></div>
+          <div class="photo-heading">
+            <span class="heading-star" aria-hidden="true">✳</span>
+            <h2>Toi, en <em>13 souvenirs</em></h2>
+            <p>Les moments qui méritent de briller encore et encore.</p>
+          </div>
+          <div class="album-layout">
+            <div class="album-sticker album-sticker-left" aria-hidden="true"><i class="fa-solid fa-camera-retro"></i><b>MEMORIES</b></div>
+            <div class="album-card">
+              <div class="photo-stage" id="photo-stage" aria-live="polite">
+                <button class="photo-placeholder" id="photo-placeholder" type="button" aria-label="Ouvrir l’album et lancer le diaporama">
+                  <span class="placeholder-icon">♡</span>
+                  <strong>Tes souvenirs<br>vont briller !</strong>
+                  <span>Clique ici pour ouvrir ton album surprise ✨</span>
+                </button>
+                <img class="active-photo" id="active-photo" alt="" hidden>
+                <div class="photo-top-label"><span>THEODORA’S CAMERA ROLL</span><span>♥</span></div>
+                <div class="photo-counter" id="photo-counter">01 <span>/</span> 13</div>
+                <span class="photo-flash" aria-hidden="true">✦</span>
+              </div>
+              <div class="album-controls">
+                <button class="gallery-arrow" id="previous-photo" type="button" aria-label="Photo précédente" hidden>←</button>
+                <div class="gallery-status"><span class="status-pulse"></span><span id="photo-caption">Tes plus beaux moments</span></div>
+                <button class="gallery-arrow" id="next-photo" type="button" aria-label="Photo suivante" hidden>→</button>
+              </div>
+              <div class="gallery-progress" id="gallery-progress" aria-label="Progression des photos" hidden></div>
+            </div>
+            <div class="album-sticker album-sticker-right" aria-hidden="true"><i class="fa-solid fa-images"></i><b>CUTIE</b></div>
+          </div>
+          <p class="album-note">Treize instants choisis avec amour, juste pour toi ♥</p>
+          <button class="pause-button" id="toggle-slideshow" type="button" aria-label="Mettre le diaporama en pause" aria-pressed="false" hidden>Ⅱ <span>PAUSE DIAPORAMA</span></button>
+        </section>
+
+        <section class="wish-section">
+          <div class="wish-scribble" aria-hidden="true">you<br>shine!</div>
+          <p class="wish-kicker">UN PETIT MOT JUSTE POUR TOI</p>
+          <h2>Tu rends la vie<br><em>plus jolie.</em></h2>
+          <p class="wish-text">Que cette nouvelle année t’apporte des aventures incroyables,<br>des fous rires sans fin et tout ce qui te fait vibrer.</p>
+          <button class="wish-button" id="wish-button" type="button">Lancer une pluie de bonheur <span>♥</span></button>
+          <p class="wish-reveal" id="wish-reveal" hidden>Tu es aimée plus que tu ne l’imagines. Joyeux anniversaire, Theodora ! ✨</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>FAIT AVEC <b>♥</b> POUR THEODORA</span>
+        <a href="#top">RETOUR EN HAUT ↑</a>
+        <span>21 · 12 · 2026</span>
+      </footer>
+    </div>
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+    <audio id="birthday-audio" preload="none" loop></audio>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Mettre la musique en pause" aria-pressed="false" hidden>♫</button>
+    <p class="music-status" id="music-status" aria-live="polite"></p>
+  </body>
+</html>
